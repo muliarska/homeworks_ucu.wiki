@@ -59,4 +59,8 @@
 
 == Діаграми абстрактних типів даних ==
 
+![](https://github.com/muliarska/homeworks_ucu/blob/master/diagrams/adt_diagrams.png)
+
 == Діаграми необхідних структур даних ==
+
+![](https://github.com/muliarska/homeworks_ucu/blob/master/diagrams/structures_diagrams.png)
