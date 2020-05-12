@@ -126,8 +126,8 @@
 * папка OneFilePerLanguage - окремий txt файл для багатьох мов. Структура: слово англійською, слово даною мовою, емоція, її інтенсивність.
 * NRC-Emotion-Intensity-Lexicon-v1.txt - txt файл з емоціями для англійських слів. Струтура: слово англійською, емоція, її інтенсивність. Цей файл буде фігурувати в дослідженні.
 * NRC-Emotion-Intensity-Lexicon-v1-ForVariousLanguages.txt - txt файл з струтурою, як і в попереднього, тільки кожне слово перекладене багатьма мовами.
-* Paper_NRC_Emotion_Intensity_Lexicon.pdf - інформація про базу даних та дослідження.
-* README.txt
+* Paper_NRC_Emotion_Intensity_Lexicon.pdf - інформація про базу даних та її дослідження.
+* README.txt - основна інформація про базу даних.
 
 Ресурс, звідки взята ця база даних: http://www.saifmohammad.com/WebPages/AffectIntensity.htm
 
